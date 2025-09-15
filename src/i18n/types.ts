@@ -53,6 +53,37 @@ export type Dict = {
       button: string;
     };
   };
+  about: {
+    title: string;
+    text: string;
+    sections: {
+      title: string;
+      text: string;
+    }[];
+  };
+  reviews: {
+    title: string;
+    items: {
+      author: string;
+      role?: string;
+      text: string;
+    }[];
+  };
+  contacts: {
+    title: string;
+    form: {
+      name: string;
+      email: string;
+      message: string;
+      submit: string;
+      success: string;
+      error: string;
+    };
+    info: {
+      address: string;
+      email: string;
+    };
+  };
   footer: {
     rights: string;
   };

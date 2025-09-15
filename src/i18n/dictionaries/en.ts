@@ -99,6 +99,68 @@ export const dict: Dict = {
       button: "Contact Us Today",
     },
   },
+  about: {
+    title: "About Us",
+    text: "We are a team of passionate professionals dedicated to creating exceptional digital experiences. Our mission is to help businesses thrive in the digital age through innovative solutions and cutting-edge technology.",
+    sections: [
+      {
+        title: "Our Mission",
+        text: "To empower businesses with innovative digital solutions that drive growth and success in an ever-evolving technological landscape.",
+      },
+      {
+        title: "Our Values",
+        text: "We believe in transparency, quality, and customer-centric approach. Every project is an opportunity to build lasting relationships and deliver exceptional value.",
+      },
+      {
+        title: "Our Expertise",
+        text: "With years of experience in web development, design, and digital strategy, we bring deep technical knowledge and creative thinking to every project.",
+      },
+    ],
+  },
+  reviews: {
+    title: "Client Reviews",
+    items: [
+      {
+        author: "Sarah Johnson",
+        role: "CEO, TechStart",
+        text: "Working with this team was an absolute pleasure. They delivered a stunning website that exceeded all our expectations. Professional, responsive, and incredibly talented.",
+      },
+      {
+        author: "Michael Chen",
+        role: "Marketing Director, InnovateCorp",
+        text: "The attention to detail and quality of work is outstanding. Our new website has significantly improved our conversion rates and user engagement.",
+      },
+      {
+        author: "Emily Davis",
+        role: "Founder, DigitalFlow",
+        text: "From concept to launch, the entire process was smooth and professional. The team understood our vision and brought it to life perfectly.",
+      },
+      {
+        author: "David Wilson",
+        text: "Exceptional service and support. The website looks amazing and performs flawlessly across all devices. Highly recommend!",
+      },
+      {
+        author: "Lisa Brown",
+        role: "Product Manager, WebSolutions",
+        text: "The team's expertise in modern web technologies is evident in every aspect of our project. They delivered on time and within budget.",
+      },
+    ],
+  },
+  contacts: {
+    title: "Get In Touch",
+    form: {
+      name: "Your Name",
+      email: "Email Address",
+      message: "Your Message",
+      submit: "Send Message",
+      success: "Thank you! Your message has been sent successfully.",
+      error: "Please fill in all required fields correctly.",
+    },
+    info: {
+      address: "123 Business Avenue, Tech City, TC 12345",
+      email: "hello@yourcompany.com",
+    },
+  },
   footer: {
     rights: "© 2024 Your Company. All rights reserved.",
   },

@@ -2,6 +2,9 @@ import { createBrowserRouter, Navigate } from "react-router-dom";
 import { isValidLocale, defaultLocale } from "@/i18n/locales";
 import App from "@/App";
 import Homepage from "@/pages/Homepage/index";
+import About from "@/pages/About";
+import Reviews from "@/pages/Reviews";
+import Contacts from "@/pages/Contacts";
 
 // Redirect to default locale if no locale or invalid locale
 const LocaleRedirect = ({ params }: { params: any }) => {
@@ -26,6 +29,18 @@ export const router = createBrowserRouter([
       {
         index: true,
         element: <Homepage />
+      },
+      {
+        path: "about",
+        element: <About />
+      },
+      {
+        path: "reviews", 
+        element: <Reviews />
+      },
+      {
+        path: "contacts",
+        element: <Contacts />
       }
     ]
   },

@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { useParams } from "react-router-dom";
 import type { Dict } from "@/i18n/types";
 
 interface DesktopNavProps {
@@ -7,10 +8,13 @@ interface DesktopNavProps {
 }
 
 export const DesktopNav = ({ dict, className }: DesktopNavProps) => {
+  const { locale } = useParams();
+  
   const navItems = [
-    { label: dict.nav.home, href: "#home" },
-    { label: dict.nav.about, href: "#about" },
-    { label: dict.nav.reviews, href: "#reviews" },
+    { label: dict.nav.home, href: "" },
+    { label: dict.nav.about, href: "about" },
+    { label: dict.nav.reviews, href: "reviews" },
+    { label: dict.nav.contacts, href: "contacts" },
   ];
 
   return (
@@ -18,7 +22,7 @@ export const DesktopNav = ({ dict, className }: DesktopNavProps) => {
       {navItems.map((item) => (
         <a
           key={item.href}
-          href={item.href}
+          href={`/${locale}/${item.href}`}
           className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
         >
           {item.label}

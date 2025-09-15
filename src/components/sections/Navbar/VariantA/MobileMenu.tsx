@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { useParams } from "react-router-dom";
 import type { Dict } from "@/i18n/types";
 
 interface MobileMenuProps {
@@ -8,12 +9,13 @@ interface MobileMenuProps {
 }
 
 export const MobileMenu = ({ dict, isOpen, onClose }: MobileMenuProps) => {
+  const { locale } = useParams();
+  
   const navItems = [
-    { label: dict.nav.home, href: "#home" },
-    { label: dict.nav.about, href: "#about" },
-    { label: dict.nav.reviews, href: "#reviews" },
-    { label: dict.nav.privacy, href: "#privacy" },
-    { label: dict.nav.contacts, href: "#contacts" },
+    { label: dict.nav.home, href: "" },
+    { label: dict.nav.about, href: "about" },
+    { label: dict.nav.reviews, href: "reviews" },
+    { label: dict.nav.contacts, href: "contacts" },
   ];
 
   if (!isOpen) return null;
@@ -32,7 +34,7 @@ export const MobileMenu = ({ dict, isOpen, onClose }: MobileMenuProps) => {
           {navItems.map((item) => (
             <a
               key={item.href}
-              href={item.href}
+              href={`/${locale}/${item.href}`}
               onClick={onClose}
               className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors py-2"
             >
